@@ -6,10 +6,10 @@ title: ProvenXP privacy policy
 
 [Français](https://ugrexat.github.io/provenxp-privacy/fr/)
 
-- **Effective date:** December 2, 2026
+- **Effective date:** December 3, 2026
 - **App:** ProvenXP: Habit Tracker Game, for Android
 - **Published by:** Revaz Ugrekhelidze, Ontario, Canada
-- **Contact:** ugrekhelidze.revaz@gmail.com
+- **Contact:** provenxp@gmail.com
 
 ## The short version
 
@@ -24,7 +24,7 @@ title: ProvenXP privacy policy
 
 ProvenXP is made by Revaz Ugrekhelidze, an individual developer in Ontario, Canada. "We" and "us" on this page mean Revaz Ugrekhelidze,
 who is the owner of ProvenXP, is responsible for your personal information, and is the person in charge of privacy. For anything about
-your privacy, write to ugrekhelidze.revaz@gmail.com.
+your privacy, write to provenxp@gmail.com.
 
 ## 2. What stays on your phone
 
@@ -117,7 +117,7 @@ We do not give your information to anyone else, unless the law requires it.
   removes its data from your phone, but not a backup in your Google account.
 
 **By email:** you can ask us to show you, correct, delete or give you a copy of the personal information we hold, or object to how we use
-it. Write to ugrekhelidze.revaz@gmail.com. It is free, and we answer within 30 days.
+it. Write to provenxp@gmail.com. It is free, and we answer within 30 days.
 
 There is no account, so we usually cannot tell which crash reports or statistics came from your phone. If we cannot find yours, we will
 tell you. We can find and delete the emails you sent us.
@@ -155,4 +155,4 @@ delete the advertising ID in your phone's settings, to limit this.
   also uses your phone's advertising ID. The app does not use your camera, microphone, contacts or photos.
 - **Other policies:** [Google](https://policies.google.com/privacy) and [Firebase](https://firebase.google.com/support/privacy).
 - **Changes:** if this policy changes, we update the date at the top and say what changed in the app's update notes.
-- **Contact:** ugrekhelidze.revaz@gmail.com
+- **Contact:** provenxp@gmail.com

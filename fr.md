@@ -8,10 +8,10 @@ permalink: /fr/
 
 [English](https://ugrexat.github.io/provenxp-privacy/)
 
-- **Date d’entrée en vigueur :** 2 décembre 2026
+- **Date d’entrée en vigueur :** 3 décembre 2026
 - **Application :** ProvenXP: Habit Tracker Game, pour Android
 - **Publiée par :** Revaz Ugrekhelidze, Ontario, Canada
-- **Contact :** ugrekhelidze.revaz@gmail.com
+- **Contact :** provenxp@gmail.com
 
 ## En bref
 
@@ -32,7 +32,7 @@ L’application est en anglais : les noms de menus sont donnés ici tels qu’il
 
 ProvenXP est créé par Revaz Ugrekhelidze, un particulier qui développe des applications en Ontario, au Canada. Sur cette page, « nous »
 désigne Revaz Ugrekhelidze, qui est propriétaire de ProvenXP, qui répond de vos renseignements personnels et qui est la personne
-responsable de la protection de la vie privée. Pour toute question sur votre vie privée, écrivez à ugrekhelidze.revaz@gmail.com.
+responsable de la protection de la vie privée. Pour toute question sur votre vie privée, écrivez à provenxp@gmail.com.
 
 ## 2. Ce qui reste sur votre téléphone
 
@@ -140,7 +140,7 @@ Nous ne donnons vos renseignements à personne d’autre, sauf si la loi l’exi
   sauvegarde dans votre compte Google.
 
 **Par courriel :** vous pouvez nous demander de vous montrer, de corriger ou de supprimer les renseignements personnels que nous détenons, ou
-de vous en donner une copie; vous pouvez aussi vous opposer à la façon dont nous les utilisons. Écrivez à ugrekhelidze.revaz@gmail.com.
+de vous en donner une copie; vous pouvez aussi vous opposer à la façon dont nous les utilisons. Écrivez à provenxp@gmail.com.
 C’est gratuit, et nous répondons dans les 30 jours.
 
 Comme il n’y a pas de compte, nous ne pouvons généralement pas savoir quels rapports de plantage ou quelles statistiques viennent de votre
@@ -188,4 +188,4 @@ Commission d’accès à l’information.
 - **Autres politiques :** [Google](https://policies.google.com/privacy?hl=fr) et [Firebase](https://firebase.google.com/support/privacy?hl=fr).
 - **Changements :** si cette politique change, nous mettons à jour la date en haut de la page et nous indiquons ce qui a changé dans les notes
   de mise à jour de l’application.
-- **Contact :** ugrekhelidze.revaz@gmail.com
+- **Contact :** provenxp@gmail.com
