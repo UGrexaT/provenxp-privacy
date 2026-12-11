@@ -6,7 +6,7 @@ title: ProvenXP privacy policy
 
 [Français](https://ugrexat.github.io/provenxp-privacy/fr/)
 
-- **Effective date:** December 3, 2026
+- **Effective date:** December 11, 2026
 - **App:** ProvenXP: Habit Tracker Game, for Android
 - **Published by:** Revaz Ugrekhelidze, Ontario, Canada
 - **Contact:** provenxp@gmail.com
@@ -33,7 +33,8 @@ These are kept in the app's private storage on your phone. We do not receive the
 - **Your game:** your hero, quests, XP, coins, history, trophies, settings and items. What you type in a quest can say something
   personal about you, so it never goes to us, to Google's crash reports or statistics, or to the ad network.
 - **Your places:** the app reads your location only when you tap a location button, while the app is open, and compares it on your
-  phone with the place you saved. It never reads your location in the background.
+  phone with the place you saved. It never reads your location in the background. If your phone's Location Accuracy setting is on,
+  Google may also receive your location to help work out where you are.
 - **Your age group:** the app asks for your year of birth once and does not keep the year. It keeps only whether you are 13 or over,
   and your age group: 13 to 15, 16 to 17, or 18 and over. The app uses it to choose ad settings and to decide whether it may ask about
   usage statistics. Because it knows only the year, someone who turns 16 or 18 this year still counts in the younger group.

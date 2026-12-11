@@ -8,7 +8,7 @@ permalink: /fr/
 
 [English](https://ugrexat.github.io/provenxp-privacy/)
 
-- **Date d’entrée en vigueur :** 3 décembre 2026
+- **Date d’entrée en vigueur :** 11 décembre 2026
 - **Application :** ProvenXP: Habit Tracker Game, pour Android
 - **Publiée par :** Revaz Ugrekhelidze, Ontario, Canada
 - **Contact :** provenxp@gmail.com
@@ -43,6 +43,8 @@ Ces éléments sont conservés dans l’espace privé de l’application, sur vo
   ou les statistiques de Google, ni au réseau publicitaire.
 - **Vos lieux :** l’application lit votre position seulement lorsque vous touchez un bouton de position, pendant que l’application est
   ouverte, et la compare sur votre téléphone avec le lieu que vous avez enregistré. Elle ne lit jamais votre position en arrière-plan.
+  Si le réglage « Précision de la localisation » de votre téléphone est activé, Google peut aussi recevoir votre position pour aider à
+  déterminer où vous êtes.
 - **Votre groupe d’âge :** l’application demande votre année de naissance une seule fois et ne la conserve pas. Elle conserve seulement si
   vous avez 13 ans ou plus, et votre groupe d’âge : 13 à 15 ans, 16 à 17 ans, ou 18 ans et plus. Elle s’en sert pour choisir les réglages
   des publicités et pour décider si elle peut vous poser la question sur les statistiques d’utilisation. Comme elle ne connaît que
